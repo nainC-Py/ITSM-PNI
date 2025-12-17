@@ -1,0 +1,168 @@
+# Environment variables
+/.env
+/.env.local
+/.env.development
+/.env.development.local
+/.env.test
+/.env.test.local
+/.env.production
+/.env.production.local
+
+# Python virtual environments
+/.venv_BacKend
+/venv
+/env
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Node dependencies
+/node_modules
+/.pnp
+.pnp.js
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# TypeScript
+*.tsbuildinfo
+
+# Testing
+/coverage
+.coverage
+htmlcov/
+.pytest_cache/
+nosetests.xml
+coverage.xml
+*.cover
+
+# Production build
+/build
+/dist
+
+# VS Code specific files
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# JetBrains IDE specific files
+.idea/
+*.iml
+*.iws
+*.ipr
+.idea_modules/
+
+# macOS specific files
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+
+# Windows specific files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux specific files
+*~
+.directory
+.Trash-*
+
+# Log files
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Local data files
+/data
+*.sqlite3
+*.db
+
+# Temporary files
+.tmp/
+.temp/
+
+# Large binary files
+*.zip
+*.tar.gz
+*.tgz
+*.7z
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+
+
+#cache files
+.cache/
+
+# Cache and embeddings files
+backend/cache/cache/*.faiss
+backend/cache/cache/*.pkl
+backend/services/faiss_ticket_index/*.faiss
+backend/services/faiss_ticket_index/*.pkl
+backend/data/chromadb/*
+chromadb/
+.chroma/
+faiss_index/*.faiss
+faiss_index/*.pkl
+embeddings/*.pkl
+embeddings/*.faiss
+embeddings/*.json
+embeddings/*.csv
+embeddings/*.db
+embeddings/*.sqlite3
+embeddings/*.log
+embeddings/*.cache
+embeddings/*.tmp
+embeddings/*.temp
+embeddings/*.zip
+embeddings/*.tar.gz
+embeddings/*.tgz
+embeddings/*.7z
+embeddings/*.ipynb_checkpoints
+embeddings/*.DS_Store
+# Cache files
+backend/cache/
+*.pkl
+
+# ChromaDB files
+backend/data/chromadb/
+*.bin
+
+# FAISS indices
+backend/services/faiss_ticket_index/
+faiss_index/
+*.faiss
+
+# Other common excludes
+__pycache__/
+*.pyc
+*.pyo
+.env
+node_modules/
+.DS_Store

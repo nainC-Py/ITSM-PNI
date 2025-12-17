@@ -1,0 +1,177 @@
+Number,Short description,Priority,State,Assignment group,Name,Created,Created by,Related Incidents,Actual start,Actual end,Activity due,Close notes,Additional comments,Business duration,Known error
+PRB0040901,Printing incorrect vehicle # for the Losspayee details for the deleted vehicle.,4 - Low,Open,CL,Sagar Parve,2025-05-26 08:14:17,Sagar.Parve@Client1.com,1,,,,,,0,FALSE
+PRB0040900,Scheduled transactions are not processing in batch ,4 - Low,Open,CL,Prasanth siddana,2025-05-23 15:42:30,prasanth.siddana@Client1.com,2,,,,,,0,FALSE
+PRB0040899, NAICS CD for Class CD description -[66561] Occupational Therapist – Office is incorrect,4 - Low,Open,CL,Sriharsha Mahanta,2025-05-23 11:23:08,Sriharsha.Mahanta@Client1.com,1,,,,,,0,FALSE
+PRB0040898,Utility Services Direct Damage (BP0456) not printing Limits,4 - Low,Open,CL,Sagar Parve,2025-05-23 05:44:13,Sagar.Parve@Client1.com,1,,,,,,0,FALSE
+PRB0040896,The Qu is in Read-only  mode and user is not able to make the required changes.,4 - Low,Open,CL,Sriharsha Mahanta,2025-05-22 15:41:01,Sriharsha.Mahanta@Client1.com,1,,,,,,0,FALSE
+PRB0040895,PLCNumber not printing on all the pages of form 8DUBAC0203,4 - Low,Pending Change,CL,Sagar Parve,2025-05-22 13:47:39,Sagar.Parve@Client1.com,1,,,,,,0,FALSE
+PRB0040892, On change summary after deleting Rental coverage but it is still displaying 'Rental changed to no but the number of days says it was changed to 15 days',4 - Low,Open,CL,Suraj Taigade,2025-05-21 07:25:42,Suraj.Taigade@Client1.com,1,,,,,,0,FALSE
+PRB0040891,The form MC1622BB0724 is not attaching  in Commercial Auto MA and VT  State Policies.,4 - Low,Open,CL,Abhishek Kataria,2025-05-20 09:10:49,Abhishek.Kataria@Client1.com,1,,,,,,0,FALSE
+PRB0040887,"Worker Compensation Policies with states - PA,TN and DE should not be issued with Schedule Mod Factors when they were not applicable. ",4 - Low,Open,CL,Sriharsha Mahanta,2025-05-19 05:38:07,Sriharsha.Mahanta@Client1.com,2,,,,,,0,FALSE
+PRB0040886,"For New Business BOR policies, after Renew, the  WCPOLS is not generated correctly.",4 - Low,Open,CL,Sriharsha Mahanta,2025-05-16 06:52:34,Sriharsha.Mahanta@Client1.com,1,,,,,,0,FALSE
+PRB0040885,ID Card is printing Vin number over Make/Model for RI state on Commercial Auto,4 - Low,Pending Change,CL,Ankit Mishra,2025-05-14 08:35:31,Ankit.Mishra@Client1.com,1,,,,,,0,FALSE
+PRB0040884,CRIT is raised as a form is not included in the WCPOLS,4 - Low,Open,CL,Sriharsha Mahanta,2025-05-13 02:40:40,Sriharsha.Mahanta@Client1.com,1,,,,,,0,FALSE
+PRB0040882,CRIT raised that the email address of the Insured is not reported for a PLC. ,4 - Low,Open,CL,Sriharsha Mahanta,2025-05-12 13:01:58,Sriharsha.Mahanta@Client1.com,2,,,,,,0,FALSE
+PRB0040881,The Address2 of the Registrant address gets default value from from Location Address and can not be updated,4 - Low,Open,CL,Sriharsha Mahanta,2025-05-08 08:59:48,Sriharsha.Mahanta@Client1.com,1,,,,,,0,FALSE
+PRB0040880, The NY drug free credit is calculating incorrectly for Final Audit.,4 - Low,Pending Change,CL,Ankit Mishra,2025-05-07 07:32:22,Ankit.Mishra@Client1.com,2,,,,,,0,FALSE
+PRB0040878,Issue with removing spousal liability when a vehicle is deleted,4 - Low,Open,PL,Ankit Babbar,2025-05-05 08:09:55,Ankit.Babbar@Client1.com,0,,,,,,0,TRUE
+PRB0040875,Unable to uncheck the Underwriting Question,4 - Low,Open,CL,Abhishek Kataria,2025-05-02 09:16:36,Abhishek.Kataria@Client1.com,1,,,,,,0,FALSE
+PRB0040873,User is able to move forward on the PLC without completing the Employee Dishonesty Questions on Building Schedule page.,4 - Low,Open,CL,Abhishek Srivastava,2025-04-30 13:29:53,Abhishek.Srivastava@Client1.com,14,,,,,,0,FALSE
+PRB0040872,Daily PDM Failures,4 - Low,Open,CL,Ankit Mishra,2025-04-30 11:40:58,Ankit.Mishra@Client1.com,1,,,,,,0,FALSE
+PRB0040871,Drug Free Credit indicator is getting true in  Final Audit Transaction.,4 - Low,Pending Change,CL,Ankit Mishra,2025-04-30 10:26:18,Ankit.Mishra@Client1.com,1,,,,,,0,FALSE
+PRB0040870,PLC stuck in closed status due to name too long error. ,4 - Low,Open,PL,Ramachandar Raghavan,2025-04-29 13:16:04,Himansu.Samantaray@Client1.com,0,,,,,,0,FALSE
+PRB0040868,The proposals do not print coverages for Underinsured Motorist or Uninsured Motorist Property Damage Limits,4 - Low,Pending Change,CL,Ankit Mishra,2025-04-29 07:43:05,Ankit.Mishra@Client1.com,1,,,,,,0,FALSE
+PRB0040863,Ride Share Indicator not reported for Backout Records in 550,4 - Low,Pending Change,CL,Sriharsha Mahanta,2025-04-11 10:46:48,Sriharsha.Mahanta@Client1.com,1,,,,,,0,FALSE
+PRB0040862,The Audit Noncompliance Charge does not appear to be rating correctly due to the split rate.,4 - Low,Pending Change,CL,Ankit Mishra,2025-04-10 07:14:35,Ankit.Mishra@Client1.com,1,,,,,,0,FALSE
+PRB0040861,Characters cut off from Form to add additional Interest 8E3517_052008 and 8E3773_032011,4 - Low,Known Error,CL,Abhishek Srivastava,2025-04-07 13:02:36,Abhishek.Srivastava@Client1.com,3,,,,,,0,FALSE
+PRB0040859,Schedule modification does not apply on a minimum PRM risk in NC,4 - Low,Open,CL,Suraj Taigade,2025-04-07 09:34:52,Suraj.Taigade@Client1.com,3,,,,,,0,FALSE
+PRB0040855,The final audit complete button is missing in commercial edge.,4 - Low,Open,CL,Abhishek Kataria,2025-04-07 08:20:26,Suraj.Taigade@Client1.com,1,,,,,,0,FALSE
+PRB0040851,Not able update the loss categories on loss and experience page for MA Auto policies,4 - Low,Open,CL,Suraj Taigade,2025-03-20 07:38:07,Suraj.Taigade@Client1.com,1,,,,,,0,FALSE
+PRB0040850,CE IRPM Worksheet is uneditable,4 - Low,Open,CL,Sriharsha Mahanta,2025-03-19 10:01:33,Sriharsha.Mahanta@Client1.com,12,,,,,,0,FALSE
+PRB0040849,"BP0237_032025 this form is not in prod for Delaware BOP, which is stopping us to print DE renewals.",4 - Low,Closed/Resolved,CL,Ankit Mishra,2025-03-18 02:40:39,Suraj.Taigade@Client1.com,3,,,,,,201600,FALSE
+PRB0040843,WC420304B0614 is not printing for addition  of wavier of subrogation in WC PLC,4 - Low,Open,CL,Suraj Taigade,2025-03-10 07:12:04,Suraj.Taigade@Client1.com,1,,,,,,0,FALSE
+PRB0040842,Page Break on PLC Indicator screen on trying to set the BOR for policies.,4 - Low,Pending Change,CL,Abhishek Srivastava,2025-03-06 16:43:15,Abhishek.Srivastava@Client1.com,5,,,,,,0,FALSE
+PRB0040840, 8E3773 cancellation  post is not reviced  by OB ,4 - Low,Pending Change,CL,Ankit Mishra,2025-03-04 07:10:33,Ankit.Mishra@Client1.com,1,,,,,,0,FALSE
+PRB0040839,Additional PIP limit is not shownig correctly on form 8DUBAC ,4 - Low,Pending Change,CL,Suraj Taigade,2025-03-03 03:48:44,Suraj.Taigade@Client1.com,1,,,,,,0,FALSE
+PRB0040837,ID card is generating for deleted vehicles in endorsement for Auto MA ,4 - Low,Open,CL,Suraj Taigade,2025-02-28 05:17:13,Suraj.Taigade@Client1.com,1,,,,,,0,FALSE
+PRB0040836,Final Audit mid-term cancel issue,4 - Low,Open,CL,Ankit Mishra,2025-02-26 06:07:05,Ankit.Mishra@Client1.com,4,,,,,,0,FALSE
+PRB0040834,Unable to print name of organization for wavier of subrogation  in change summary form,4 - Low,Pending Change,CL,Suraj Taigade,2025-02-25 05:41:51,Sagar.Parve@Client1.com,1,,,,,,0,FALSE
+PRB0040832,The Loan Lease Gap Coverage is occurring twice in a same vehicle,4 - Low,Open,CL,Abhishek Kataria,2025-02-23 08:13:18,Abhishek.Kataria@Client1.com,1,,,,,,0,FALSE
+PRB0040831,"In a Minimum PRM PLC  when Merit Rating Factor is selected, Rating message is displayed -Merit Rating does not apply on a minimum PRM risk in <State>",4 - Low,Open,CL,Sriharsha Mahanta,2025-02-21 12:14:59,Sriharsha.Mahanta@Client1.com,2,,,,,,0,FALSE
+PRB0040829,Minimum PRM calculation for short term PLC,4 - Low,Closed/Resolved,CL,Sriharsha Mahanta,2025-02-21 11:22:58,Sriharsha.Mahanta@Client1.com,1,,,,,,1094400,FALSE
+PRB0040828,Sub versions for class CD 8720 should present,4 - Low,Open,CL,Suraj Taigade,2025-02-21 10:40:20,Suraj.Taigade@Client1.com,1,,,,,,0,FALSE
+PRB0040827,Roof Report is not available in Underwriting Summary ,4 - Low,Open,CL,Sriharsha Mahanta,2025-02-21 10:26:12,Sriharsha.Mahanta@Client1.com,1,,,,,,0,FALSE
+PRB0040826,OOB,4 - Low,Open,,,2025-02-21 05:17:41,Riya.Rana@Client1.com,0,,,,,,0,FALSE
+PRB0040824,Plan CD is getting blank for CT MLUM2 PLC. ,4 - Low,Open,PL,Ramachandar Raghavan,2025-02-20 10:49:16,Himansu.Samantaray@Client1.com,0,,,,,,0,FALSE
+PRB0040822,Risk state is getting object reference error while initiating non-renew transaction.,4 - Low,Open,CL,Ankit Mishra,2025-02-13 13:45:50,Ankit.Mishra@Client1.com,1,,,,,,0,FALSE
+PRB0040821,MVR passing for drivers after failing/ Not scored. Multiple MVR calls gets driver to pass.,4 - Low,Open,CL,Abhishek Srivastava,2025-02-12 10:15:51,Abhishek.Srivastava@Client1.com,3,,,,,,0,FALSE
+PRB0040820, StoredProc CorrectQuXML is not working after adding Compression logic ,3 - Moderate,Open,CL,Sagar Parve,2025-02-07 09:49:13,prasanth.siddana@Client1.com,0,,,,,,0,FALSE
+PRB0040819,Form missing in prod BP0113_032025 causing print issues,4 - Low,Closed/Resolved,CL,Suraj Taigade,2025-02-04 10:03:26,Suraj.Taigade@Client1.com,2,,,,,,432000,FALSE
+PRB0040816,Greenshot Not Working,4 - Low,Open,,,2025-01-31 10:29:15,Robyn.Hovet@Client1.com,0,,,,,,0,FALSE
+PRB0040815,Audits on non-pay cancellation automation process failing in CE - FDCLM200,2 - High,Closed/Resolved,CL,Prasanth siddana,2025-01-30 14:55:45,prasanth.siddana@Client1.com,7,,,,,,580201,FALSE
+PRB0040814,The word 'unusual' is misspelled and needs to be corrected to 'unusual' in Underwriting Questions page ,4 - Low,Closed/Resolved,CL,Sriharsha Mahanta,2025-01-29 06:43:12,Sriharsha.Mahanta@Client1.com,1,,,,,,1584000,FALSE
+PRB0040813,Daily Transaction failures in PDM due to WC8024D0620 and WC990603,4 - Low,Closed/Resolved,CL,Ankit Mishra,2025-01-16 07:48:55,Ankit.Mishra@Client1.com,0,,,,,,259200,FALSE
+PRB0040812,FDCLM040 Job is taking too long to run during night batch,2 - High,Closed/Resolved,CL,Prasanth siddana,2025-01-13 20:03:05,prasanth.siddana@Client1.com,6,,,,,,936670,FALSE
+PRB0040811,"When Pending Renew exist if user add APC, it is not copied to the Onset Renewal",4 - Low,Open,PL,Himansu Samantaray,2025-01-10 09:40:57,Ramachandar.Raghavan@Client1.com,1,,,,,,0,FALSE
+PRB0040810,Insert to PDM failed Error : Unable to translate bytes [A2] at index 421992 from specified CD page to UniCD.,4 - Low,Closed/Resolved,CL,Ankit Mishra,2025-01-06 14:37:45,prasanth.siddana@Client1.com,23,,,,,,2064200,FALSE
+PRB0040805,Final Audit is not available in dropdown for Transaction Type,4 - Low,Open,CL,Sriharsha Mahanta,2024-12-31 08:40:32,Sriharsha.Mahanta@Client1.com,8,,,,,,0,FALSE
+PRB0040804,CR Automation Tool not working correctly. Pop up alert message of an Unknown server Error.,4 - Low,Closed/Resolved,CL,Abhishek Srivastava,2024-12-30 16:21:00,Abhishek.Srivastava@Client1.com,12,,,,,,515459,FALSE
+PRB0040802,PLC number not displaying on 2nd instance of the form  CA9923 and 8E3517 ,3 - Moderate,Closed/Resolved,CL,Ankit Mishra,2024-12-27 01:54:09,Ankit.Mishra@Client1.com,1,,,,,,1843200,FALSE
+PRB0040801,For cancelled policies the agent continues to get email notifications to have the drivers list updated. ,4 - Low,Pending Change,CL,Suraj Taigade,2024-12-26 10:57:46,Suraj.Taigade@Client1.com,2,,,,,,0,FALSE
+PRB0040800,Need to reduce commission percentage,4 - Low,Closed/Resolved,CL,Riya Rana,2024-12-24 06:52:44,Riya.Rana@Client1.com,1,,,,,,489600,FALSE
+PRB0040797,Vehicle Replace on OOS Amend transaction is not reflecting correct model on onset amend transaction created on top of renewal,4 - Low,Open,PL,Himansu Samantaray,2024-12-18 06:42:16,Mohd.Sorathiya@Client1.com,1,,,,,,0,FALSE
+PRB0040795,Hired & Non Owned Auto proposal limits differ from PLC issuance limits,4 - Low,Pending Change,CL,Suraj Taigade,2024-12-12 08:11:31,Suraj.Taigade@Client1.com,1,,,,,,0,FALSE
+PRB0040794,MM99540411(UNDERINSURED MOTORISTS COVERAGE -MASSACHUSETTS) is rolling with incorrect footer version in CE,4 - Low,Open,,,2024-12-12 07:31:28,Riya.Rana@Client1.com,1,,,,,,0,FALSE
+PRB0040793,Night batch ABEND in FDCLM040 - Due to cursor issues,2 - High,Closed/Resolved,CL,Prasanth siddana,2024-12-10 17:33:49,prasanth.siddana@Client1.com,4,,,,,,671276,FALSE
+PRB0040792,,4 - Low,Open,,,2024-12-05 11:44:50,Ramachandar.Raghavan@Client1.com,0,,,,,,0,FALSE
+PRB0040790,Daily Transaction failures in PDM,3 - Moderate,Closed/Resolved,CL,Ankit Mishra,2024-11-25 10:51:05,Ankit.Mishra@Client1.com,8,,,,,,1094400,FALSE
+PRB0040788,Guidewire CLM Center Ticket- Error message-ISO Queue related to Exposure Added,4 - Low,Open,,,2024-11-20 11:02:14,Ishwaryadevi.Bandla@Client1.com,2,,,,,,0,FALSE
+PRB0040787,Error while landing on pricing page for Auto policies (TX state) effective greater than 1/1/25,2 - High,Closed/Resolved,CL,Suraj Taigade,2024-11-19 10:32:24,Suraj.Taigade@Client1.com,8,,,,,,1036800,FALSE
+PRB0040786,NY Auto Qu Create Date before 08-16-2024 has issue with Make Grouping table ,4 - Low,Closed/Resolved,PL,Chinmay Kamila,2024-11-06 10:33:52,Mohd.Sorathiya@Client1.com,11,,,,,,1814400,FALSE
+PRB0040785,"If a PLC has multiple locations but the state of location#1 is not the Primary Rating State, the OH Stop Gap PRM is getting reset to 0",4 - Low,Closed/Resolved,CL,Sriharsha Mahanta,2024-10-30 09:08:19,Sriharsha.Mahanta@Client1.com,1,,,,,,230855,FALSE
+PRB0040784,CA3107 and CA3113 in NY are not being rolled on to the PLC correctly,4 - Low,Closed/Resolved,CL,Abhishek Srivastava,2024-10-28 16:47:14,Abhishek.Srivastava@Client1.com,6,,,,,,1809879,FALSE
+PRB0040782,WC right pay policies are not reporting to Insurepay portal ,2 - High,Open,CL,Ankit Mishra,2024-10-28 10:23:12,prasanth.siddana@Client1.com,27,,,,,,0,FALSE
+PRB0040780,While opening WC TAS Page receiving JavaScript error: Cannot read properties of null (reading 'removeCls'),4 - Low,Closed/Resolved,CL,Suraj Taigade,2024-10-22 10:03:17,Suraj.Taigade@Client1.com,1,,,,,,1929600,FALSE
+PRB0040779,Policies are not reporting to DMV,4 - Low,Closed/Resolved,CL,Suraj Taigade,2024-10-22 09:51:08,Suraj.Taigade@Client1.com,2,,,,,,1929600,FALSE
+PRB0040777,Final Audit transaction incorrect Change PRM,4 - Low,Closed/Resolved,CL,Abhishek Kataria,2024-10-21 12:47:16,Abhishek.Kataria@Client1.com,1,,,,,,1783112,FALSE
+PRB0040776,Expense constant of $200 is being calculated twice.,4 - Low,Closed/Resolved,CL,Riya Rana,2024-10-18 10:11:11,Riya.Rana@Client1.com,1,,,,,,1843200,FALSE
+PRB0040773,PLC index number block is changed to 26 from 250 after the Duck creek upgrade in Dec 2022.,4 - Low,Closed/Resolved,CL,Prasanth siddana,2024-10-15 14:23:43,prasanth.siddana@Client1.com,1,,,,,,1834822,FALSE
+PRB0040772,Effective and Expiration dates wrong,4 - Low,Open,CL,Sriharsha Mahanta,2024-10-15 10:26:44,Abhishek.Kataria@Client1.com,99,,,,,,0,FALSE
+PRB0040770,User with PRM context is not able to issue the Endorse transaction created with Reason CD - DUE TO AUDIT - Add Classification(s),4 - Low,Closed/Resolved,CL,Sriharsha Mahanta,2024-10-11 11:55:22,Sriharsha.Mahanta@Client1.com,1,,,,,,604800,FALSE
+PRB0040769,VA Ordinance Home inheritance Issue,4 - Low,Closed/Resolved,PL,Himansu Samantaray,2024-10-10 11:42:27,Mohd.Sorathiya@Client1.com,53,,,,,,979200,FALSE
+PRB0040768,"On enquiring a PLC , details of different PLC are returned",4 - Low,Closed/Resolved,CL,Sriharsha Mahanta,2024-10-08 08:18:03,Sriharsha.Mahanta@Client1.com,1,,,,,,57600,FALSE
+PRB0040767,Auto - CR33202 - ModelYearFactor not defaulted for 2025 and greater vehicles causing system page break - Old Manuscripts,4 - Low,Closed/Resolved,PL,Himansu Samantaray,2024-10-07 12:07:11,Mohd.Sorathiya@Client1.com,7,,,,,,1065238,FALSE
+PRB0040765,For Insights/Snowflake the fields used to show the ANCY Number and Ageny Name is showing incorrect data.,4 - Low,Closed/Resolved,CL,Abhishek Srivastava,2024-10-01 17:06:22,Abhishek.Srivastava@Client1.com,0,,,,,,2355982,FALSE
+PRB0040764,WC graded commission in CE is showing as xx.xx % in CE but reporting a rounding commission value to 55 as xx.x %. ,2 - High,Closed/Resolved,CL,Prasanth siddana,2024-09-30 19:43:15,prasanth.siddana@Client1.com,2,,,,,,3097144,FALSE
+PRB0040763,OOB Issue - 550 PRM issue for liability- Legacy issue,4 - Low,Closed/Resolved,CL,Surabhi Gupta,2024-09-30 11:34:00,Sriharsha.Mahanta@Client1.com,11,,,,,,115200,FALSE
+PRB0040762,‌Broadened PIP Schedule is deleted under renew but printed again in change summary when vehicle was deleted,4 - Low,Closed/Resolved,CL,Suraj Taigade,2024-09-27 06:57:56,Suraj.Taigade@Client1.com,1,,,,,,2419200,FALSE
+PRB0040759,Deprecated By Column is not getting updated correctly in Database,4 - Low,Open,PL,Ramachandar Raghavan,2024-09-25 08:16:08,Mohd.Sorathiya@Client1.com,1,,,,,,0,FALSE
+PRB0040758,"User wants to cancel the prior term with the cancellation reason 'rewrite-correction,",4 - Low,Closed/Resolved,CL,Riya Rana,2024-09-24 08:51:03,Riya.Rana@Client1.com,3,,,,,,979200,FALSE
+PRB0040756,Change summary has message related to change in Garaging Location even though no such changes have been done,4 - Low,Closed/Resolved,CL,Sriharsha Mahanta,2024-09-24 08:05:53,Sriharsha.Mahanta@Client1.com,1,,,,,,2476800,FALSE
+PRB0040755,Print reconciliation process is not working 100% after the compression project - Impacting PDM errors,2 - High,Closed/Resolved,CL,Riya Rana,2024-09-23 13:21:44,prasanth.siddana@Client1.com,14,,,,,,1032193,FALSE
+PRB0040754,Incorrect or Unwanted CRN are generated,4 - Low,Closed/Resolved,CL,Prasanth siddana,2024-09-23 10:34:26,Suraj.Taigade@Client1.com,7,,,,,,4204800,FALSE
+PRB0040752,Incorrect Address line 2 printing on WC990603 ,4 - Low,Closed/Resolved,CL,Suraj Taigade,2024-09-23 08:55:07,Suraj.Taigade@Client1.com,26,,,,,,2361600,FALSE
+PRB0040749,The commercial edge is not pulling all endorsements onto final PLC. ,4 - Low,Closed/Resolved,CL,Abhishek Kataria,2024-09-21 03:44:54,Abhishek.Kataria@Client1.com,1,,,,,,288000,FALSE
+PRB0040748,Missing Print document - Print not generated,4 - Low,Closed/Resolved,CL,Prasanth siddana,2024-09-20 07:24:29,Sriharsha.Mahanta@Client1.com,4,,,,,,201600,FALSE
+PRB0040747,"Endorse eff 9/16/2024, Building #9 was not being printed on forms 8S1019 and BP0409.",4 - Low,Closed/Resolved,CL,Riya Rana,2024-09-20 05:06:59,Riya.Rana@Client1.com,1,,,,,,2419200,FALSE
+PRB0040746,The effective date was being printed incorrectly on the ID card.,4 - Low,Open,CL,Riya Rana,2024-09-20 04:31:30,Riya.Rana@Client1.com,8,,,,,,0,FALSE
+PRB0040745,trying to amend billing account number in CE to match other accounts - receiving error that its  an invalid number ,4 - Low,Closed/Resolved,CL,Riya Rana,2024-09-20 04:22:23,Riya.Rana@Client1.com,1,,,,,,1036800,FALSE
+PRB0040744,Express Transactions Missing on PDM side,4 - Low,Closed/Resolved,PL,Ramachandar Raghavan,2024-09-19 12:42:04,Ramachandar.Raghavan@Client1.com,0,,,,,,636016,FALSE
+PRB0040743,PLC was not picked up for Rerate in Mass re-rate,4 - Low,Closed/Resolved,CL,Sriharsha Mahanta,2024-09-19 09:09:22,Sriharsha.Mahanta@Client1.com,1,,,,,,2419200,FALSE
+PRB0040742,Page break Error While Aborting the Pending Endorsement,3 - Moderate,Pending Change,CL,Panchghante Prakash,2024-09-19 07:51:42,Suraj.Taigade@Client1.com,13,,,,,,0,FALSE
+PRB0040741,<Web Service Issue> Issue with Licensing,4 - Low,Closed/Resolved,CL,Sriharsha Mahanta,2024-09-18 09:44:56,Sriharsha.Mahanta@Client1.com,3,,,,,,3427200,FALSE
+PRB0040740,"The endorsement print missing eff 8/19/24 ""A TRUCK WAS ADDED, VIN ENDING #2527""",4 - Low,Closed/Resolved,CL,Abhishek Kataria,2024-09-18 08:37:27,Abhishek.Kataria@Client1.com,2,,,,,,230400,FALSE
+PRB0040739,The PRM for earthquake and volcanic eruption coverage is not calculating in the rating worksheet.,4 - Low,Closed/Resolved,CL,Riya Rana,2024-09-18 08:22:11,Riya.Rana@Client1.com,1,,,,,,2476800,FALSE
+PRB0040737,Form 8E3933 is not printing.,4 - Low,Open,CL,Riya Rana,2024-09-18 08:27:44,Riya.Rana@Client1.com,27,,,,,,0,FALSE
+PRB0040736,"Vehicle Type of the Vehicle is getting reset to ""Truck"" even after changing it to ""Private Passenger""",4 - Low,Closed/Resolved,CL,Ankit Mishra,2024-09-18 04:13:31,Sriharsha.Mahanta@Client1.com,1,,,,,,2390400,FALSE
+PRB0040733,NC Home Pre Renewal not happening for policies which are supposed to be non renewed,4 - Low,Open,PL,Chinmay Kamila,2024-09-13 05:30:29,Mohd.Sorathiya@Client1.com,4,,,,,,0,FALSE
+PRB0040731,CovPIPSchedVehicleDesc error while printing,4 - Low,Open,CL,Abhishek Kataria,2024-09-12 10:03:55,Abhishek.Kataria@Client1.com,13,,,,,,0,FALSE
+PRB0040730,"In the WCPOLS report for the PLC, the RT 25 does not have the WC000302 form details when the ""Designated Workplaces Exclusion"" is selected as ""Blanket""",4 - Low,Closed/Resolved,CL,Sriharsha Mahanta,2024-09-12 07:54:41,Sriharsha.Mahanta@Client1.com,52,,,,,,259200,FALSE
+PRB0040729,"User is not able to Update the answer on Underwriting Questions page, once selected during PLC creation",3 - Moderate,Closed/Resolved,CL,Abhishek Srivastava,2024-09-11 13:02:04,Abhishek.Srivastava@Client1.com,2,,,,,,2773797,FALSE
+PRB0040728,Account Credit Referral - Correction,4 - Low,Closed/Resolved,PL,Mohd Sorathiya,2024-09-05 11:14:56,Mohd.Sorathiya@Client1.com,5,,,,,,230400,FALSE
+PRB0040727,We are getting a Blank territory on Location Schedule page for the State of CT on BOP policies (New Business Policies),3 - Moderate,Closed/Resolved,CL,Abhishek Srivastava,2024-08-29 21:48:20,Abhishek.Srivastava@Client1.com,9,,,,,,0,TRUE
+PRB0040726,"Getting Rating Message - All locations must have a ""Dealers plates"" exposure as a rating basis. Please return to the ""Garage Schedule"" page and verify",4 - Low,Open,CL,Sriharsha Mahanta,2024-08-27 05:21:08,Abhishek.Kataria@Client1.com,4,,,,,,0,FALSE
+PRB0040725,OH stop gap should be available for Client National Ins. of Ohio from 07/01/2024,2 - High,Closed/Resolved,CL,Suraj Taigade,2024-08-26 01:54:35,Suraj.Taigade@Client1.com,1,,,,,,2937600,FALSE
+PRB0040723,"Rating error message in Final Audit - ""There are one or more locations in CT that do not have associated classes"".",4 - Low,Closed/Resolved,CL,Panchghante Prakash,2024-08-23 05:41:45,Sriharsha.Mahanta@Client1.com,3,,,,,,835200,FALSE
+PRB0040721,BOP minimum PRM is not reporting to 550,4 - Low,Open,CL,Sriharsha Mahanta,2024-08-21 15:16:58,prasanth.siddana@Client1.com,10,,,,,,0,FALSE
+PRB0040719,All new business transactions in NY were missing the endorsement RT 07 records on the WCPOLS file,4 - Low,Closed/Resolved,CL,Sriharsha Mahanta,2024-08-21 11:53:51,Sriharsha.Mahanta@Client1.com,2,,,,,,720000,FALSE
+PRB0040718,FDCLMINSPC1 is failing in batch on a regular basis,4 - Low,Open,CL,Ankit Mishra,2024-08-20 09:55:18,prasanth.siddana@Client1.com,8,,,,,,0,FALSE
+PRB0040716,The ANCY Id in the Qu table is not updated correctly and getting error when agent access the PLC,4 - Low,Known Error,PL,Pallavi Khurana,2024-08-20 04:43:31,Mohd.Sorathiya@Client1.com,31,,,,,,0,FALSE
+PRB0040715,EmployersLiabilityIncreasedLimitsBalanceToMinimum is not adding correctly during the final audit ,2 - High,Closed/Resolved,CL,Suraj Taigade,2024-08-19 18:44:53,prasanth.siddana@Client1.com,67,,,,,,3892917,FALSE
+PRB0040712,"Endorsement does not have ""Approve and Complete"" button in the Underwriting Summary screen",4 - Low,Closed/Resolved,CL,Sriharsha Mahanta,2024-08-19 11:10:03,Sriharsha.Mahanta@Client1.com,0,,,,,,144000,FALSE
+PRB0040711,0% COMMISSION paid on some CE policies,4 - Low,Closed/Resolved,CL,Prasanth siddana,2024-08-16 11:33:41,prasanth.siddana@Client1.com,12,,,,,,1641600,FALSE
+PRB0040710,WC policies are failing in print on the same day whihc is causing huge count of daily PDM failures,4 - Low,Closed/Resolved,CL,Prasanth siddana,2024-08-16 11:17:36,prasanth.siddana@Client1.com,8,,,,,,806400,FALSE
+PRB0040707,Aggregate query Interface issue,4 - Low,Closed/Resolved,CL,Abhishek Srivastava,2024-08-16 10:08:28,jacob.mathews@Client1.com,0,,,,,,3295542,TRUE
+PRB0040706,User cannot issue the PLC due to an IRPM issue.,4 - Low,Closed/Resolved,CL,Riya Rana,2024-08-13 09:28:40,Riya.Rana@Client1.com,0,,,,,,201600,FALSE
+PRB0040704,Uniclass proposal issue for Large Policies- Incident # INC0638881,4 - Low,Open,CL,Ravi Sharma,2024-08-11 09:39:46,jacob.mathews@Client1.com,1,,,,,,0,FALSE
+PRB0040701,Error shown in pricing page related to invalid Protection Class INC0638101,4 - Low,Closed/Resolved,CL,Surabhi Gupta,2024-08-07 11:37:53,Sriharsha.Mahanta@Client1.com,1,,,,,,1413108,FALSE
+PRB0040700,IRPM error message on Summary screen,4 - Low,Closed/Resolved,CL,Abhishek Kataria,2024-08-07 10:44:03,Abhishek.Kataria@Client1.com,49,,,,,,3168000,FALSE
+PRB0040697,User is not able to cancel the PLC.,4 - Low,Closed/Resolved,CL,Riya Rana,2024-08-07 10:20:41,Riya.Rana@Client1.com,3,,,,,,1008000,FALSE
+PRB0040695,CR33107: Fix clearing cache issue for user who trying to update Mortgage,3 - Moderate,Closed/Resolved,PL,Mohd Sorathiya,2024-07-22 23:39:55,Mohd.Sorathiya@Client1.com,20,,,,,,864000,FALSE
+PRB0040694,Umbrella Cross Reference Issue when MLD is removed in Auto,4 - Low,Open,PL,Chinmay Kamila,2024-07-22 08:23:12,Mohd.Sorathiya@Client1.com,17,,,,,,0,TRUE
+PRB0040693,Stuck in Referred,4 - Low,Closed/Resolved,PL,Chinmay Kamila,2024-07-11 06:28:09,Mohd.Sorathiya@Client1.com,112,,,,,,4268969,TRUE
+PRB0040692,MVR Reorder,4 - Low,Open,PL,Chinmay Kamila,2024-07-11 01:57:27,Mohd.Sorathiya@Client1.com,47,,,,,,0,FALSE
+PRB0040688,Unable to add the Uniclass Qu in Proposal because of MQ error.,4 - Low,Pending Change,MSAPI,Dabbakuti Baburao,2024-06-24 08:36:36,Pradip.Prasad@Client1.com,12,,,,,,0,FALSE
+PRB0040682,Information trasancations in CE failing in PDM. ,4 - Low,Open,CL,Prasanth siddana,2024-06-21 11:44:58,prasanth.siddana@Client1.com,2,,,,,,0,FALSE
+PRB0040681,Committed transactions are getting deleted from Express Rate,4 - Low,Open,PL,Chinmay Kamila,2024-06-19 17:03:11,Ramachandar.Raghavan@Client1.com,11,,,,,,0,FALSE
+PRB0040680,In Final audit transaction error message is displayed - There are one or more locations in <State> that do not have associated classes.,4 - Low,Pending Change,CL,Sriharsha Mahanta,2024-06-19 11:20:34,prasanth.siddana@Client1.com,7,,,,,,0,TRUE
+PRB0040679,Discontinued / Unlicensed agent policies are getting non renewed instead of getting renewed to the new agent CD provided by ANCY service,4 - Low,Closed/Resolved,PL,Pallavi Khurana,2024-06-19 07:57:45,Mohd.Sorathiya@Client1.com,71,,,,,,2476800,TRUE
+PRB0040678,Do not show/display issue button to users when account number is blank on the PLC,3 - Moderate,Closed/Resolved,CL,Srinivasa Kakara,2024-06-17 09:57:12,prasanth.siddana@Client1.com,2,,,,,,2073600,FALSE
+PRB0040677,Getting page break for Duplicate Customer Care record.,4 - Low,Pending Change,PL,Mohd Sorathiya,2024-06-14 16:47:06,Ramachandar.Raghavan@Client1.com,16,,,,,,0,FALSE
+PRB0040676,Terminated / Unlicensed Agent,4 - Low,Closed/Resolved,PL,Pallavi Khurana,2024-06-12 08:39:48,Mohd.Sorathiya@Client1.com,5,,,,,,1411200,FALSE
+PRB0040675,Auto - CR32930 - ModelYearFactor not defaulted for 2025 and greater vehicles causing system page break,4 - Low,Closed/Resolved,PL,Pallavi Khurana,2024-05-28 05:36:28,Mohd.Sorathiya@Client1.com,5,,,,,,864000,TRUE
+PRB0040674,Umbrella - Duplicate VIN issue when multiple motorbike or snowmobile is added on the PLC.,4 - Low,Closed/Resolved,PL,Pallavi Khurana,2024-05-28 05:00:36,Mohd.Sorathiya@Client1.com,17,,,,,,666124,TRUE
+PRB0040673,Renewals not visible to non ITAdmin Context users - PreRenewProcessStatus Flag needs to be updated,4 - Low,Pending Change,PL,Ramachandar Raghavan,2024-05-28 02:57:18,Mohd.Sorathiya@Client1.com,48,,,,,,0,TRUE
+PRB0040672,Duplicate SSN,4 - Low,Closed/Resolved,PL,Mohd Sorathiya,2024-05-24 15:24:01,sudarsan.swain@Client1.com,13,,,,,,3044318,TRUE
+PRB0040671,Cancellation is causing Negative Receivable,4 - Low,Closed/Resolved,PL,Sudarsan swain,2024-05-23 12:28:18,Mohd.Sorathiya@Client1.com,6,,,,,,545567,FALSE
+PRB0040670,Pre renewal pull date displayed on Company information screen is incorrect (-120 days) and correct date is (-90 days) for NY HO policies.,4 - Low,Closed/Resolved,PL,Himansu Samantaray,2024-05-23 12:26:55,Mohd.Sorathiya@Client1.com,4,,,,,,2100914,FALSE
+PRB0040669,Home - Dog Question becomes read only if selected 'No' in Error - BiteHistory,4 - Low,Closed/Resolved,PL,Mohd Sorathiya,2024-05-23 12:24:25,Mohd.Sorathiya@Client1.com,6,,,,,,3082736,TRUE
+PRB0040668,Duplicate SSN Issue,4 - Low,Closed/Resolved,PL,Ramachandar Raghavan,2024-05-23 12:22:45,Mohd.Sorathiya@Client1.com,0,,,,,,56272,FALSE
+PRB0040667,change in mule service to fetch cross reference policies on renewal for account credit,4 - Low,Closed/Resolved,PL,Mohd Sorathiya,2024-05-23 12:21:44,Mohd.Sorathiya@Client1.com,1,,,,,,751475,FALSE
+PRB0040666,DEC Reprint,4 - Low,Open,PL,Mohd Sorathiya,2024-05-23 12:10:15,Mohd.Sorathiya@Client1.com,9,,,,,,0,FALSE
+PRB0040664,Incorrect Expiration date set on Umbrella Qus,3 - Moderate,Known Error,CL,Abhishek Srivastava,2024-05-21 13:28:20,Abhishek.Srivastava@Client1.com,13,,,,,,0,FALSE
+PRB0040663,Submit Button Missing - Clue Status,4 - Low,Open,PL,Ramachandar Raghavan,2024-05-17 15:45:17,sudarsan.swain@Client1.com,39,,,,,,0,TRUE
+PRB0040660,New business allowed with an STG acount which is in collection status.,3 - Moderate,Closed/Resolved,CL,Prasanth siddana,2024-05-13 13:51:22,prasanth.siddana@Client1.com,1,,,,,,2758309,FALSE
+PRB0040657,Auto ID Cards are not printing on Server15 issued policies.,4 - Low,Closed/Resolved,CL,Abhishek Srivastava,2024-05-10 16:43:09,Abhishek.Srivastava@Client1.com,7,,,,,,569446,FALSE
+PRB0040656,Automated batch renewal process issued a PLC with 2021 eff date instead of 2024,3 - Moderate,Closed/Resolved,CL,Prasanth siddana,2024-05-10 12:52:57,prasanth.siddana@Client1.com,2,,,,,,746118,FALSE
+PRB0040655,Newly created Users ID's Account Expiration date is set incorrectly.,2 - High,Closed/Resolved,CL,Abhishek Srivastava,2024-05-10 12:19:24,Abhishek.Srivastava@Client1.com,7,,,,,,1362901,FALSE
+PRB0040654,Users questioning the Term PRM or Change PRM.,4 - Low,Closed/Resolved,PL,Ramachandar Raghavan,2024-05-10 06:33:31,Sunil.Badwal@Client1.com,4,,,,,,806400,FALSE
+PRB0040652,Operation Fund Surcharge is being added twice for Anniversary Rated Policies,4 - Low,Closed/Resolved,CL,Srinivasa Kakara,2024-05-09 07:06:17,Sunil.Badwal@Client1.com,1,,,,,,2851200,FALSE
+PRB0040651,"MA auto, DMV eform being created prior to endorsement completion",4 - Low,Closed/Resolved,CL,Pradip Prasad,2024-05-09 07:05:37,Sunil.Badwal@Client1.com,1,,,,,,951270,FALSE
+PRB0040650,flash bind Qu unable to decline,4 - Low,Closed/Resolved,CL,Pradip Prasad,2024-05-09 07:04:53,Sunil.Badwal@Client1.com,1,,,,,,842374,FALSE
+PRB0040649,Complete Named Insured's not printing on PLC.  CE GAC 5533272,4 - Low,Closed/Resolved,CL,Pradip Prasad,2024-05-09 07:03:48,Sunil.Badwal@Client1.com,1,,,,,,842290,FALSE
+PRB0040648,Error message in Final Audit transaction,4 - Low,Pending Change,CL,Suraj Taigade,2024-05-09 07:01:10,Sunil.Badwal@Client1.com,5,,,,,,0,FALSE
+PRB0040647,The following error is shown in pricing page Invalid key: CompanyWithTier=06TierAA. ,4 - Low,Closed/Resolved,CL,Sriharsha Mahanta,2024-05-09 07:00:33,Sunil.Badwal@Client1.com,4,,,,,,3908413,FALSE
+PRB0040646,CE Qus from last year are not converting over to changed effective dates of 4/1/2024-2025.,4 - Low,Closed/Resolved,CL,Sriharsha Mahanta,2024-05-09 06:59:52,Sunil.Badwal@Client1.com,10,,,,,,842152,FALSE
+PRB0040645,PLC Stuck in Approved Status,4 - Low,Closed/Resolved,CL,Suraj Taigade,2024-05-09 06:58:57,Sunil.Badwal@Client1.com,3,,,,,,2707200,FALSE
+PRB0040644,Agent facing  Client National Authorization: Client Umbrella submission for LEO CONSTRUCTION LLC is authorized.,4 - Low,Closed/Resolved,CL,Suraj Taigade,2024-05-09 06:57:52,Sunil.Badwal@Client1.com,1,,,,,,2707200,FALSE
+PRB0040643,Trying to issue an endorsement when I go to hit approve & complete get system error,4 - Low,Closed/Resolved,CL,Suraj Taigade,2024-05-09 06:56:55,Sunil.Badwal@Client1.com,4,,,,,,2707200,FALSE
+PRB0040642,Short rate factor not applied to Liquor Liability PRM for short term policies.,4 - Low,Closed/Resolved,CL,Srinivasa Kakara,2024-05-09 06:54:59,Sunil.Badwal@Client1.com,2,,,,,,5299200,FALSE
+PRB0040640,Billing Account Validation Issue. ,3 - Moderate,Closed/Resolved,CL,Srinivasa Kakara,2024-05-08 16:52:42,Abhishek.Srivastava@Client1.com,24,,,,,,2862880,TRUE
+PRB0040639,For some of the personal line Qus  precisely is not returning protection class which is causing a page break in express. User is not able to proceed further ,4 - Low,Open,DWH,Vijay Narayan,2024-05-08 07:51:47,Sunil.Badwal@Client1.com,0,,,,,,0,FALSE
+PRB0040638,User unable to approve the referral  from workstation queue,4 - Low,Open,PL,Pallavi Khurana,2024-05-08 07:50:03,Sunil.Badwal@Client1.com,30,,,,,,0,FALSE
+PRB0040637,Credit report not ordered correctly during PLC creation,4 - Low,Open,PL,Chinmay Kamila,2024-05-08 07:47:43,Sunil.Badwal@Client1.com,45,,,,,,0,FALSE
+PRB0040636,VIN Not Found,4 - Low,Closed/Resolved,PL,Ramachandar Raghavan,2024-05-08 07:37:24,Sunil.Badwal@Client1.com,37,,,,,,2073600,FALSE
+PRB0040635,The Client Id in the Xml is not updated correctly in history XML and agent is not able to access the PLC,4 - Low,Closed/Resolved,PL,Mohd Sorathiya,2024-05-08 07:34:52,Sunil.Badwal@Client1.com,40,,,,,,4665600,TRUE
+PRB0040634,Renewal reporting Issues,4 - Low,Open,PL,Himansu Samantaray,2024-05-08 07:32:44,Sunil.Badwal@Client1.com,55,,,,,,0,TRUE
+PRB0040627,Please add the new Test NetScaler to existing NetScaler Firewall Rule.,4 - Low,Open,,,2024-04-06 12:03:42,Paritosh.Das@Client1.com,1,,,,,,0,FALSE

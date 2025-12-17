@@ -1,0 +1,317 @@
+import React, { useState, useEffect } from 'react';
+import {
+  Box,
+  Paper,
+  Typography,
+  Avatar,
+  Chip,
+} from '@mui/material';
+import {
+  Person3Rounded as PersonIcon,
+  SmartToy as BotIcon,
+} from '@mui/icons-material';
+import { Message } from '../types';
+import DataTable from './DataTable';
+import ReactMarkdown from 'react-markdown';
+import remarkGfm from 'remark-gfm';
+import rehypeRaw from 'rehype-raw';
+import rehypeSanitize from 'rehype-sanitize';
+
+interface MessageItemProps {
+  message: Message;
+}
+
+const MessageItem: React.FC<MessageItemProps> = ({ message }) => {
+  const isUser = message.role === 'user';
+  const isCSV = message.content_type === 'csv';
+  const [parsedContent, setParsedContent] = useState<any>(null);
+  
+  useEffect(() => {
+    // Try to parse the content as JSON if it's not from a user
+    if (!isUser) {
+      try {
+        if (typeof message.content === 'string' && 
+            (message.content.startsWith('{') || message.content.includes('{"text":'))) {
+          const jsonContent = JSON.parse(message.content);
+          setParsedContent(jsonContent);
+        } else {
+          setParsedContent(null);
+        }
+      } catch (error) {
+        console.error("Failed to parse message content as JSON:", error);
+        setParsedContent(null);
+      }
+    }
+  }, [message.content, isUser]);
+
+  const formatTimestamp = (timestamp: string) => {
+    const date = new Date(timestamp);
+    return date.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+  };
+
+  return (
+    <Box
+      sx={{
+        display: 'flex',
+        justifyContent: isUser ? 'flex-end' : 'flex-start',
+        mb: 1.5, // Reduced margin bottom
+        maxWidth: '100%',
+      }}
+    >
+      <Box
+        sx={{
+          display: 'flex',
+          flexDirection: isUser ? 'row-reverse' : 'row',
+          alignItems: 'flex-start',
+          gap: 0.75, // Reduced gap
+          maxWidth: '85%', // Slightly wider messages
+        }}
+      >
+        {/* Avatar */}
+        <Avatar
+          sx={{
+            bgcolor: isUser ? 'primary.main' : 'secondary.main',
+            width: 28, // Smaller avatar
+            height: 28, // Smaller avatar
+          }}
+        >
+          {isUser ? <PersonIcon sx={{ fontSize: '1rem' }} /> : <BotIcon sx={{ fontSize: '1rem' }} />}
+        </Avatar>
+
+        {/* Message Content */}
+        <Box sx={{ minWidth: 0, flex: 1 }}>
+          <Paper
+            elevation={1}
+            sx={{
+              p: 1.5, // Reduced padding
+              bgcolor: isUser ? '#2a5298' : '#333333', // Custom colors for better contrast
+              color: '#ffffff', // White text for both user and assistant
+              borderRadius: 1.5, // Slightly smaller radius
+              wordBreak: 'break-word',
+            }}
+          >
+            {/* Message Header */}
+            <Box
+              sx={{
+                display: 'flex',
+                justifyContent: 'space-between',
+                alignItems: 'center',
+                mb: 0.5, // Reduced bottom margin
+              }}
+            >
+              <Typography
+                variant="caption"
+                sx={{
+                  fontWeight: 'bold',
+                  color: '#ffffff', // White text for better readability
+                  fontSize: '0.7rem', // Smaller font size
+                }}
+              >
+                {isUser ? 'You' : 'Assistant'}
+              </Typography>
+              <Box sx={{ display: 'flex', alignItems: 'center', gap: 0.75 }}>
+                {isCSV && (
+                  <Chip
+                    label="CSV"
+                    size="small"
+                    color="info"
+                    variant="outlined"
+                    sx={{ height: 18, fontSize: '0.65rem' }} // Smaller chip
+                  />
+                )}
+                <Typography
+                  variant="caption"
+                  sx={{
+                    color: 'rgba(255,255,255,0.7)', // Semi-transparent white
+                    fontSize: '0.7rem', // Smaller font size
+                  }}
+                >
+                  {formatTimestamp(message.timestamp)}
+                </Typography>
+              </Box>
+            </Box>
+
+            {/* Message Text */}
+            {isUser ? (
+              <Typography
+                variant="body2" // Smaller text variant
+                sx={{
+                  whiteSpace: 'pre-wrap',
+                  color: '#ffffff', // White text for both user and assistant
+                  fontSize: '0.85rem', // Custom smaller font size
+                  lineHeight: 1.4, // Tighter line height
+                }}
+              >
+                {message.content}
+              </Typography>
+            ) : isCSV ? (
+              // If the message is marked as CSV type, display it directly in the DataTable
+              <Box>
+                <Typography
+                  variant="body2"
+                  sx={{
+                    color: '#ffffff',
+                    fontSize: '0.85rem',
+                    marginBottom: '1rem',
+                  }}
+                >
+                  Here's the data you requested:
+                </Typography>
+                <Box sx={{ mt: 2 }}>
+                  <DataTable 
+                    data={message.content} 
+                    title="CSV Data"
+                  />
+                </Box>
+              </Box>
+            ) : parsedContent ? (
+              // Render the JSON content with markdown and CSV
+              <Box>
+                {/* Text/Markdown Content */}
+                {parsedContent.text && (
+                  <Box sx={{ mb: 2 }}>
+                    <Typography
+                      variant="body2"
+                      sx={{
+                        color: '#ffffff',
+                        fontSize: '0.85rem',
+                        lineHeight: 1.6,
+                      }}
+                    >
+                      {parsedContent.text}
+                    </Typography>
+                  </Box>
+                )}
+                
+                {/* Markdown Content */}
+                {parsedContent.markdown && (
+                  <Box 
+                    sx={{ 
+                      mb: 2,
+                      '& h1, & h2, & h3, & h4, & h5, & h6': {
+                        color: '#ffffff',
+                        marginTop: '1rem',
+                        marginBottom: '0.5rem',
+                      },
+                      '& h1': { fontSize: '1.4rem' },
+                      '& h2': { fontSize: '1.3rem' },
+                      '& h3': { fontSize: '1.1rem' },
+                      '& p': { 
+                        marginBottom: '0.75rem',
+                        color: '#f0f0f0',
+                      },
+                      '& ul, & ol': {
+                        paddingLeft: '1.5rem',
+                        marginBottom: '0.75rem',
+                      },
+                      '& li': {
+                        marginBottom: '0.25rem',
+                      },
+                      '& code': {
+                        backgroundColor: 'rgba(255, 255, 255, 0.1)',
+                        padding: '0.1rem 0.3rem',
+                        borderRadius: '0.2rem',
+                      },
+                      '& pre': {
+                        backgroundColor: 'rgba(255, 255, 255, 0.1)',
+                        padding: '0.75rem',
+                        borderRadius: '0.3rem',
+                        overflowX: 'auto',
+                        marginBottom: '0.75rem',
+                      },
+                      '& a': {
+                        color: '#10a37f',
+                      }
+                    }}
+                  >
+                    <ReactMarkdown 
+                      remarkPlugins={[remarkGfm]} 
+                      rehypePlugins={[rehypeRaw, rehypeSanitize]}
+                    >
+                      {parsedContent.markdown}
+                    </ReactMarkdown>
+                  </Box>
+                )}
+                
+                {/* If there's CSV data in the parsed content */}
+                {parsedContent.csv && (
+                  <Box sx={{ mt: 2 }}>
+                    <DataTable 
+                      data={parsedContent.csv} 
+                      title="Incident Data"
+                    />
+                  </Box>
+                )}
+              </Box>
+            ) : (
+              // Render normal content or try to detect if it's markdown
+              <Box 
+                sx={{ 
+                  '& h1, & h2, & h3, & h4, & h5, & h6': {
+                    color: '#ffffff',
+                    marginTop: '1rem',
+                    marginBottom: '0.5rem',
+                  },
+                  '& h1': { fontSize: '1.4rem' },
+                  '& h2': { fontSize: '1.3rem' },
+                  '& h3': { fontSize: '1.1rem' },
+                  '& p': { 
+                    marginBottom: '0.75rem',
+                    color: '#f0f0f0',
+                  },
+                  '& ul, & ol': {
+                    paddingLeft: '1.5rem',
+                    marginBottom: '0.75rem',
+                  },
+                  '& li': {
+                    marginBottom: '0.25rem',
+                  },
+                  '& code': {
+                    backgroundColor: 'rgba(255, 255, 255, 0.1)',
+                    padding: '0.1rem 0.3rem',
+                    borderRadius: '0.2rem',
+                  },
+                  '& pre': {
+                    backgroundColor: 'rgba(255, 255, 255, 0.1)',
+                    padding: '0.75rem',
+                    borderRadius: '0.3rem',
+                    overflowX: 'auto',
+                    marginBottom: '0.75rem',
+                  },
+                  '& a': {
+                    color: '#10a37f',
+                  }
+                }}
+              >
+                <Typography
+                  variant="body2"
+                  sx={{
+                    whiteSpace: 'pre-wrap',
+                    color: '#ffffff',
+                    fontSize: '0.85rem',
+                    lineHeight: 1.6,
+                  }}
+                >
+                  {message.content}
+                </Typography>
+              </Box>
+              >
+                {message.content}
+              </ReactMarkdown>
+            )}
+          </Paper>
+
+          {/* CSV Data Table - For standalone CSV data not in JSON */}
+          {isCSV && message.csv_data && message.csv_data.length > 0 && (
+            <DataTable
+              data={message.csv_data}
+              title={`Data from ${formatTimestamp(message.timestamp)}`}
+            />
+          )}
+        </Box>
+      </Box>
+    </Box>
+  );
+};
+
+export default MessageItem;

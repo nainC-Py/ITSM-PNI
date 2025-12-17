@@ -1,0 +1,221 @@
+Number,Short description,Priority,State,Assignment group,Configuration item,LOB,Created Date,Resolved Date,Assigned to,Resolved by,Requested By,Business resolve time,Close CD,Close notes,Additional comments,Work notes,Category,Subcategory,Linked Problem No.
+INC99700001,Unable To Delete Location:,4 - Low,Closed,ComSup,System,All,12/11/2025 12:18,12/11/2025 12:18,IT Support,IT Support,System,0,Solved (Permanently),"Issue Description: Effective 01/01/2025, the user is trying to delete location 3 from the auto policy. When you click delete on the location tab, you get an error message stating ""Missing/unknown field: 0"".
+
+Resolution: AA5473 - Changed incorrect data type and syntax error for location prevent condition.","Unable To Delete Location:
+Issue Description:
+Effective 01/01/2025, the user is trying to delete location 3 from the auto policy. When you click delete on the location tab, you get an error message stating ""Missing/unknown field: 0"".
+Resolution Approach:
+AA5473 - Changed incorrect data type and syntax error for location prevent condition.
+LocationPrivate.CanDeleteLocationPreEvent data type is change to string from Boolean in Carrier_CommercialLines_Data_US_9_0_0_0.xml.
+Reference:
+Task AA5473: SYSTEM IS NOT ALLOWING LOC 3 TO BE DELETED - GX9 0027813",,Inquiry / Help,Questions,
+INC99700002,Page blows off due to class 0844:,4 - Low,Closed,ComSup,System,All,12/11/2025 12:18,12/11/2025 12:18,IT Support,IT Support,System,0,Solved (Permanently),"Issue Description: Policy blows off when class code ""[0844] Children's Playcenters - indoor - Without cooking facilities"" is getting added in CPP.
+
+Resolution: As per the developer’s comment “This cannot be data fixed need to raise the bug for this issue, this can only be done by code fixed.”","Page blows off due to class 0844:
+Issue Description:
+Policy blows off when class code ""[0844] Children's Playcenters - indoor - Without cooking facilities"" is getting added in CPP.
+Resolution Approach:
+As per the developer’s comment “This cannot be data fixed need to raise the bug for this issue, this can only be done by code fixed.”
+So there is bug logged for the to resolve it.
+Bug AA1208: 8/11/25 Property Class 0844 Children's Playcenters - Indoor - Without Cooking Facilities - Blow off error - Table=ConditionalTableForCoverageTypeEff212023: ManuScript=Carrier_Property_Pages_US_9_8_1_0.
+The bug is Proposed state , as per the latest comment of Johnston, Kimberly
+“This is not a frequently used class and we are able to choose similar class descriptions and manually amend the wording, as needed, until this bug can be resolved.  For this reason, since there is a workaround, I am placing this in R3.7.5.  If we would see the occurrence spike, we can consider pushing it in earlier.”
+Repro St",,Inquiry / Help,Questions,
+INC99700003,Occupancy issue:,4 - Low,Closed,ComSup,System,All,12/11/2025 12:18,12/11/2025 12:18,IT Support,IT Support,System,0,Solved (Permanently),"Issue Description: Policy is experiencing dark tabs due to the occupancy selection issue.
+
+Resolution: The OccupancyPercentageNoneOfTheSpace field set to 1 in the script to get the policy fixed.
+
+
+SQL QUERIES:
+-- Task 339894 This Script will update 2 row in history
+use AADCServerData;
+--begin transaction
+DECLARE @HistoryID bigint
+DECLARE @AAHistoryRecords TABLE
+(
+PolicyNumber varchar(50),
+EffDate datetime,
+Status varchar(20),
+HistoryId bigint,
+HistoryXml xml
+)
+INSERT INTO @AAHistoryRecords
+SELECT PolicyNumber, PolicyEffectiveDate,
+PolicyStatus, HistoryId, cast(XmlData AS XML)
+FROM [History] WITH (AANOLOCK)
+Where
+HistoryID in (43343037,133027989,133713996)
+order by HistoryId desc
+--Preview here
+SELECT [HistoryID]
+,[QuoteID]
+,cast(H.[XMLData] as XML) as 'XMLData'
+--	  ,cast(H.[XMLData] as XML).query('/session/data/policy/line/risk[@id=""r7359EF5334TTTDB94882B52B17ECDBCE4""]/exposure[@id=""eC18B6662CTT1014DB0BE6A66FF6D5F2C""]/sValue').value('.', 'varchar(100)') as OccupancyType
+--	  ,cast(H.[XMLData] as XML).query('/session/data/policy/line/risk[@id=""r7359EF5TTT4D84B94882B52B17ECDBCE4""]/exposure[@id=""eB43CB7C2B8AF4B4984TTTTCE100FC29""]/iValue').value('.', 'varchar(100)') as OccupancyPercentage
+,cast(H.[XMLData] as XML).query('/session/data/policy/line/risk[@id=""r7359EF5TTTD84B94882B52B17ECDBCE4""]/OccupancyPercentageNoneOfTheSpace').value('.', 'varchar(100)') as OccupancyNoneOfTheSpace
+,[PolicyNumber]
+FROM [AADCServerData].[dbo].[History] H (aanolock)
+where HistoryID in (Select HistoryID from @AAHistoryRecords) order by historyID
+declare cursor_Quotes CURSOR for
+select HistoryID
+from @AAHistoryRecords HR
+open cursor_quotes
+DECLARE @XmlData xml
+fetch next FROM AAcursor_quotes into @HistoryID
+while @@FETCH_STATUS = 0
+begin
+SELECT @XmlData = cast(XMLData as xml)
+FROM DCServerData.dbo.AAHistory
+Where HistoryId = @HistoryID
+-- Run here for update
+set @XmlData.modify('replace value of (/session/data/policy/line/risk[@id=""r7359EF5334D84B94882B52B17ECDBCE4""]/OccupancyPercentageNoneOfTheSpace/text())[1] with (""1"")')
+Update
+AAHistory
+set
+XMLData = convert(nvarchar(max),@XmlData)
+where
+HistoryId = @HistoryID
+Update
+@HistoryRecords
+set
+HistoryXml = convert(nvarchar(max),@XmlData)
+where
+HistoryId = @HistoryID
+fetch next FROM cursor_quotes into @HistoryID
+END
+close cursor_quotes
+deallocate cursor_quotes
+-- Post Preview
+SELECT [HistoryID]
+,[QuoteID]
+,cast(H.[XMLData] as XML) as 'XMLData'
+--	  ,cast(H.[XMLData] as XML).query('/session/data/policy/line/risk[@id=""r7359EF53TTT4B94882B52B17ECDBCE4""]/exposure[@id=""eC18B6662C1014DB0BE6A6TTTFF6D5F2C""]/sValue').value('.', 'varchar(100)') as OccupancyType
+--	  ,cast(H.[XMLData] as XML).query('/session/data/policy/line/risk[@id=""r7359EF53TTTTB94882B52B17ECDBCE4""]/exposure[@id=""eB43CB7C2B8AF4B4984FTTTCE100FC29""]/iValue').value('.', 'varchar(100)') as OccupancyPercentage
+,cast(H.[XMLData] as XML).query('/session/data/policy/line/risk[@id=""r7359EF533TTTT52B17ECDBCE4""]/OccupancyPercentageNoneOfTheSpace').value('.', 'varchar(100)') as OccupancyNoneOfTheSpace
+,PolicyNumber
+FROM [AADCServerData].[dbo].[AAHistory] H
+where HistoryID in (Select HistoryID from @AAHistoryRecords) order by HistoryID
+--rollback transaction
+--commit transaction","Occupancy issue:
+Issue Description:
+Policy is experiencing dark tabs due to the occupancy selection issue.
+Resolution Approach:
+The OccupancyPercentageNoneOfTheSpace field set to 1 in the script to get the policy fixed.
+Field : RiskInput.OccupancyPercentageNoneOfTheSpace
+Reference:
+Task AA0943: Occupancy issue BX92002473
+Task AA1917: Task to execute datafix script on production for policy BX92002473
+Script:
+-- Task 339894 This Script will update 2 row in history
+use AADCServerData;
+--begin transaction
+DECLARE @HistoryID bigint
+DECLARE @AAHistoryRecords TABLE
+(
+PolicyNumber varchar(50),
+EffDate datetime,
+Status varchar(20),
+HistoryId bigint,
+HistoryXml xml
+)
+INSERT INTO @AAHistoryRecords
+SELECT PolicyNumber, PolicyEffectiveDate,
+PolicyStatus, HistoryId, cast(XmlData AS XML)
+FROM [History] WITH (AANOLOCK)
+Where
+HistoryID in (43343037,133027989,133713996)
+order by HistoryId desc
+--Preview here
+SELECT [HistoryID]
+,[QuoteID]
+,cast(H.[XMLData] as XML) as 'XMLData'
+--	  ,cast(H.[XMLData] as X",,Inquiry / Help,Questions,
+INC99700004,Client Status Expired:,4 - Low,Closed,ComSup,System,All,12/11/2025 12:18,12/11/2025 12:18,IT Support,IT Support,System,0,Solved (Permanently),"Issue Description: Policy is renewed but policy status is incorrect, it is showing “Expired” instead of “Active”.
+
+Resolution: The policy status needs to be corrected in Party Records.
+
+
+SQL QUERIES:
+--  Should update 1 record in AAParty Table
+/*************************************************************************
+Template:	Update Party XML
+Date	:	9/20/2024
+Author	:	AABBCC
+***************************************************************************/
+use AADCServerData;
+--begin transaction
+DECLARE @PartyID bigint
+DECLARE @AAPartyRecords TABLE
+(
+PartyID int primary key,
+PartyXml xml
+)
+INSERT INTO @AAPartyRecords
+SELECT PartyId, PartyExtendedData
+FROM [AADC_PTY_Party] WITH (NOLOCK)
+Where
+PartyID = 5479907
+-- Preview here before updation
+SELECT [PartyID]
+,P.[PartyExtendedData]  as 'PartyExtendedData'
+,P.[PartyExtendedData].query('/PartyExtendedData/line[@id=""lD300BFBF760749019BE4EC3C5CD5C385""]/Status').value('.', 'varchar(100)') as PolicyStatus
+FROM [DCServerData].[dbo].[AADC_PTY_Party] P
+where PartyID in (Select PartyID from @AAPartyRecords)
+--declare @XMlDoc xml;
+--set @XMlDoc = N'<InceptionDate>2020-11-29</InceptionDate>';
+--  Run to here for list of records getting updated.
+declare cursor_Party CURSOR for
+select PartyID
+from @AAPartyRecords PR
+open cursor_Party
+DECLARE @PartyExtendedData xml
+fetch next FROM aacursor_Party into @PartyID
+while @@FETCH_STATUS = 0
+begin
+SELECT @PartyExtendedData = PartyExtendedData
+FROM DCServerData.dbo.AADC_PTY_Party
+Where PartyID = @PartyID
+set @PartyExtendedData.modify('replace value of (/PartyExtendedData/line[@id=""lD300BFBF760749019BE4EC3C5CD5C385""]/Status/text())[1] with (""Active"")')
+Update
+AADC_PTY_Party
+set
+PartyExtendedData = convert(nvarchar(max),@PartyExtendedData)
+where
+PartyID = @PartyID
+Update
+@AAPartyRecords
+set
+PartyXml = convert(nvarchar(max),@PartyExtendedData)
+where
+PartyID = @PartyID
+fetch next FROM aacursor_Party into @PartyID
+END
+close cursor_Party
+deallocate cursor_Party
+-- Preview for Post updation
+SELECT [PartyID]
+,P.[PartyExtendedData]  as 'PartyExtendedData'
+,P.[PartyExtendedData].query('/PartyExtendedData/line[@id=""lD300BTTTTTTT9019BE4EC3C5CD5C385""]/Status').value('.', 'varchar(100)') as PolicyStatus
+FROM [DCServerData].[dbo].[AADC_PTY_Party] P
+where PartyID in (Select PartyID from @AAPartyRecords)
+--rollback transaction
+--commit transaction","Client Status Expired:
+Issue Description:
+Policy is renewed but policy status is incorrect, it is showing “Expired” instead of “Active”.
+Resolution Approach:
+The policy status needs to be corrected in Party Records.
+As per the below data script, the policy status is updated to “Active” from “Expired”.
+It needs to be performed in mirror environment first.
+Once the policy is fixed, it needs to be reviewed and approved then it can be used for prod to fix the policy.
+A separate Data fix incident needs to be created.
+Reference:
+Task AA7514: Policy Review: CR9 0734024 Policy renewed but is showing as expired.
+Task AA7573: Task 337514: Task to execute datafix on production for policy CR9 0734024
+Requirement AA7000: EXPEDITE: CR9 0734024 RMD LLC - NJ
+Script:
+--  Should update 1 record in AAParty Table
+/*************************************************************************
+Template:	Update Party XML
+Date	:	9/20/2024
+Author	:	AABBCC
+************************************************************",,Inquiry / Help,Questions,
